@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
 env:
   COMPARTMENT_ID: ${{ secrets.OCI_COMPARTMENT_ID }}
-  IMAGE_ID: "ocid1.image.oc1.phx.aaaaaaaaazaq7x2lteh65i4y7mrffrx5j6njukbzrqkpijhcngv7xaqsu3oq"
+  IMAGE_ID: "ocid1.image.oc1.phx.aaaaaaaazaq7x2lteh65i4y7mrffrx5j6njukbzrqkpijhcngv7xaqsu3oq"
   SUBNET_ID: ${{ secrets.OCI_SUBNET_ID }}
   OCI_CLI_REGION: "us-phoenix-1"
   OCI_CLI_USER: ${{ secrets.OCI_CLI_USER }}
